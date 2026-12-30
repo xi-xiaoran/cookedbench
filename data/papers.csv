@@ -1,0 +1,81 @@
+source_paper,title,venue,table
+arXiv:1911.09419,Learning Hierarchy-Aware Knowledge Graph Embeddings for Link Prediction,AAAI 2020,Table 3
+arXiv:2002.08053,Progressive Identification of True Labels for Partial-Label Learning,ICML 2020,Table 2
+arXiv:2006.07836,Part-dependent Label Noise: Towards Instance-dependent Label Noise,NeurIPS 2020,Table 2
+arXiv:2006.11468,Beyond Homophily in Graph Neural Networks: Current Limitations and Effective Designs,NeurIPS 2020,Table 5
+arXiv:2006.13554,Normalized Loss Functions for Deep Learning with Noisy Labels,ICML 2020,Table 2
+arXiv:2007.10732,Shape-aware Semi-supervised 3D Semantic Segmentation for Medical Images,MICCAI 2020,Table 1
+arXiv:2012.03236,Cross-Layer Distillation with Semantic Calibration,IEEE TKDE 2022,Tables 2-3
+arXiv:2102.11533,Accurate Learning of Graph Representations with Graph Multiset Pooling,ICLR 2021,Table 1
+arXiv:2104.08736,Stochastic Optimization of Areas Under Precision-Recall Curves with Provable Convergence,NeurIPS 2021,Table 1
+arXiv:2105.04522,Generalized Jensen-Shannon Divergence Loss for Learning with Noisy Labels,NeurIPS 2021,Table 1
+arXiv:2105.13001,Estimating Instance-dependent Bayes-label Transition Matrix using a Deep Neural Network,ICML 2022,Table 2
+arXiv:2106.03110,Asymmetric Loss Functions for Learning with Noisy Labels,ICML 2021,Table 1
+arXiv:2106.05731,Leveraged Weighted Loss for Partial Label Learning,ICML 2021,Table 2
+arXiv:2106.15853,Understanding and Improving Early Stopping for Learning with Noisy Labels,NeurIPS 2021,Table 2
+arXiv:2109.08970,Temporal Knowledge Graph Completion using Box Embeddings,AAAI 2022,Table 3
+arXiv:2109.09960,Mutual Consistency Learning for Semi-supervised Medical Image Segmentation,Medical Image Analysis 2022,"Tables 1, 2 and 3"
+arXiv:2112.06386,Sparse Structure Learning via Graph Neural Networks for Inductive Document Classification,AAAI 2022,Table 2
+arXiv:2112.08025,TLogic: Temporal Logical Rules for Explainable Link Forecasting on Temporal Knowledge Graphs,AAAI 2022,Table 1
+arXiv:2201.12741,GARNET: Reduced-Rank Topology Learning for Robust and Scalable Graph Neural Networks,LoG 2022,Table 2
+arXiv:2202.03580,"Convolutional Neural Networks on Graphs with Chebyshev Approximation, Revisited",NeurIPS 2022,Table 7
+arXiv:2202.05441,Learning Causally Invariant Representations for Out-of-Distribution Generalization on Graphs,NeurIPS 2022,Table 2
+arXiv:2202.07919,HousE: Knowledge Graph Embedding with Householder Parameterization,ICML 2022,Table 2
+arXiv:2203.09168,On the Pitfalls of Heteroscedastic Uncertainty Estimation with Probabilistic Neural Networks,ICLR 2022,Table S2
+arXiv:2204.03845,Decompositional Generation Process for Instance-Dependent Partial Label Learning,ICLR 2023,Table 1
+arXiv:2204.10037,DropMessage: Unifying Random Dropping for Graph Neural Networks,AAAI 2023,Table 2
+arXiv:2204.11046,Decoupled Side Information Fusion for Sequential Recommendation,SIGIR 2022,Table 2
+arXiv:2205.04280,TGANet: Text-guided attention for improved polyp segmentation,MICCAI 2022,Table 1
+arXiv:2205.08434,DNNR: Differential Nearest Neighbors Regression,ICML 2022,Table 1
+arXiv:2206.00517,One Positive Label is Sufficient: Single-Positive Multi-Label Learning with Label Enhancement,NeurIPS 2022,Table 1
+arXiv:2206.00806,XBound-Former: Toward Cross-scale Boundary Modeling in Transformers,IEEE TMI 2023,Table I
+arXiv:2206.06720,Deep Variational Implicit Processes,ICLR 2023,Table 11
+arXiv:2206.10206,Personalized Subgraph Federated Learning,ICML 2023,Table 2
+arXiv:2206.14409,BATFormer: Towards Boundary-Aware Lightweight Transformer for Efficient Medical Image Segmentation,IEEE JBHI 2023,Table V
+arXiv:2207.01066,NP-Match: When Neural Processes meet Semi-Supervised Learning,ICML 2022,Table 1
+arXiv:2207.07888,SizeShiftReg: a Regularization Method for Improving Size-Generalization in Graph Neural Networks,NeurIPS 2022,Table 3
+arXiv:2208.03523,Generalizing Downsampling from Regular Data to Graphs,AAAI 2023,Table 1
+arXiv:2209.10365,SoLar: Sinkhorn Label Refinery for Imbalanced Partial-Label Learning,NeurIPS 2022,Table 1
+arXiv:2210.06391,What Makes Graph Neural Networks Miscalibrated?,NeurIPS 2022,"Tables 1 and 10, GCN backbone"
+arXiv:2210.12316,Learning Vector-Quantized Item Representation for Transferable Sequential Recommenders,WWW 2023,Table 2
+arXiv:2211.14065,Beyond Smoothing: Unsupervised Graph Representation Learning with Edge Heterophily Discriminating,AAAI 2023,Table 1
+arXiv:2301.12077,ALIM: Adjusting Label Importance Mechanism for Noisy Partial Label Learning,NeurIPS 2023,Table 1
+arXiv:2302.01524,Ordered GNN: Ordering Message Passing to Deal with Heterophily and Over-smoothing,ICLR 2023,Table 2
+arXiv:2305.01520,Conditional Graph Information Bottleneck for Molecular Relational Learning,ICML 2023,Table 2
+arXiv:2305.08040,Provable Multi-instance Deep AUC Maximization with Stochastic Pooling,ICML 2023,Table 2
+arXiv:2305.08295,CLImage: Human-Annotated Datasets for Complementary-Label Learning,TMLR 2025,Table 1
+arXiv:2305.10498,Edge Directionality Improves Learning on Heterophilic Graphs,LoG 2023,Table 3
+arXiv:2305.16912,Disambiguated Attention Embedding for Multi-Instance Partial-Label Learning,NeurIPS 2023,Table 2
+arXiv:2305.18424,Repeated Random Sampling for Minimizing the Time-to-Accuracy of Learning,ICLR 2024,Table 5
+arXiv:2305.19395,DyGen: Learning from Noisy Labels via Dynamics-Enhanced Generative Modeling,KDD 2023,Table 1
+arXiv:2305.19987,InGram: Inductive Knowledge Graph Embedding via Relation Graphs,ICML 2023,Table 1
+arXiv:2306.03288,"Deep Learning From Crowdsourced Labels: Coupled Cross-Entropy Minimization, Identifiability, and Regularization",ICLR 2023,Table 1
+arXiv:2306.10453,Evaluating Graph Neural Networks for Link Prediction: Current Pitfalls and New Benchmarking,NeurIPS 2023,Table 4
+arXiv:2306.12330,ProtoGate: Prototype-based Neural Networks with Global-to-local Feature Selection for Tabular Biomedical Data,ICML 2024,Table 2
+arXiv:2306.12646,Learnability and Algorithm for Continual Learning,ICML 2023,Table 2
+arXiv:2306.14775,Parameter-Level Soft-Masking for Continual Learning,ICML 2023,Table 2
+arXiv:2307.02100,MDViT: Multi-domain Vision Transformer for Small Medical Image Segmentation Datasets,MICCAI 2023,Table 2
+arXiv:2308.13168,IOMatch: Simplifying Open-Set Semi-Supervised Learning with Joint Inliers and Outliers Utilization,ICCV 2023,Table 1
+arXiv:2310.16520,Towards Self-Interpretable Graph-Level Anomaly Detection,NeurIPS 2023,Table 2
+arXiv:2402.14393,Graph Parsing Networks,ICLR 2024,Table 1
+arXiv:2402.16383,COPER: Correlation-based Permutations for Multi-View Clustering,ICLR 2025,Table 2
+arXiv:2403.17729,EulerFormer: Sequential User Behavior Modeling with Complex Vector Attention,SIGIR 2024,Table 4
+arXiv:2404.09491,Large Language Models Can Automatically Engineer Features for Few-Shot Tabular Learning,ICML 2024,Table 1
+arXiv:2404.15786,Rethinking model prototyping through the MedMNIST+ dataset collection,Scientific Reports 2025,Table 2
+arXiv:2406.17251,TopoGCL: Topological Graph Contrastive Learning,AAAI 2024,Tables 1 and 2
+arXiv:2407.09523,MuseCL: Predicting Urban Socioeconomic Indicators via Multi-Semantic Contrastive Learning,IJCAI 2024,Table 1
+arXiv:2407.09918,DiffRect: Latent Diffusion Label Rectification for Semi-supervised Medical Image Segmentation,MICCAI 2024,Table 1
+arXiv:2408.00426,A Cross-Domain Benchmark for Active Learning,NeurIPS 2024 Datasets and Benchmarks,Table 8
+arXiv:2409.05546,Generative Recommender with End-to-End Learnable Item Tokenization,SIGIR 2025,Table 3
+arXiv:2409.16118,TabEBM: A Tabular Data Augmentation Method with Distinct Class-Specific Energy-Based Models,NeurIPS 2024,Table 7
+arXiv:2410.06976,Matcha: Mitigating Graph Structure Shifts with Test-Time Adaptation,ICLR 2025,Table 1
+arXiv:2410.20105,FedSSP: Federated Graph Learning with Spectral Knowledge and Personalized Preference,NeurIPS 2024,Table 1
+arXiv:2502.18334,Structural Alignment Improves Graph Test-Time Adaptation,AISTATS 2026,Table 2
+arXiv:2506.21579,LLM2Rec: Large Language Models Are Powerful Embedding Models for Sequential Recommendation,KDD 2025,Table 3
+arXiv:2508.02387,ε-Softmax: Approximating One-Hot Vectors for Mitigating Label Noise,NeurIPS 2024,Table 2
+arXiv:2511.07028,Wavelet Enhanced Adaptive Frequency Filter for Sequential Recommendation,AAAI 2026,Table 1
+PMC10019780,CustOmics: A versatile deep-learning based strategy for multi-omics integration,PLOS Computational Biology 2023,Table 4
+PMC11056029,DeepKEGG: a multi-omics data integration framework with biological insights for cancer recurrence prediction and biomarker discovery,Briefings in Bioinformatics 2024,Table 3
+PMC11653202,MORE: a multi-omics data-driven hypergraph integration network for biomedical data classification and biomarker identification,Briefings in Bioinformatics 2025,Table 2
+PMC12204196,IGCN: integrative graph convolution networks for patient level insights and biomarker discovery in multi-omics integration,Bioinformatics 2025,Table 1
+PMC8187432,MOGONET integrates multi-omics data using graph convolutional networks allowing patient classification and biomarker identification,Nature Communications 2021,Tables 2-4
