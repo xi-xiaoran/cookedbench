@@ -1,6 +1,22 @@
+<div align="center">
+
 # CookedBench
 
-*As in "cooking the data".* Do language models notice fabricated numbers in results tables?
+**Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results**
+
+*As in "cooking the data". Do language models notice fabricated numbers in results tables?*
+
+<img alt="240 fabricated and 120 genuine tables" src="https://img.shields.io/badge/tables-240_fabricated_%7C_120_genuine-D9623B">
+<img alt="14 models" src="https://img.shields.io/badge/models-14-3F6FA6">
+<img alt="Python 3" src="https://img.shields.io/badge/python-3-555555">
+<a href="LICENSE"><img alt="Code: MIT" src="https://img.shields.io/badge/code-MIT-2E7D32"></a>
+<a href="#licence"><img alt="Data: CC BY 4.0" src="https://img.shields.io/badge/data-CC_BY_4.0-2E7D32"></a>
+
+[Spot the fake](#one-of-these-two-tables-is-fabricated-which-one) · [Benchmark](#the-benchmark) · [Results](#results) · [Test a model](#test-a-model) · [Citation](#citation) · [Answer](#the-answer)
+
+</div>
+
+---
 
 ## One of these two tables is fabricated. Which one?
 
@@ -15,24 +31,24 @@ Both compare the same ten classifiers and report mean ± standard deviation (%) 
 - Table B: extra trees and the depth-5 forest both score 87.15 ± 0.55 on Australian.
 - Table B: MLP-128×2 is the best method on two datasets and the second worst on the other two.
 
-**We asked the models.** Three are sure that Table A cannot be genuine. Three are sure about Table B. This is how they argue. TP and TN are the positive and negative cases that a run classifies correctly, FP the false positives.
+**We asked the models.** 🟦 Three are sure that Table A cannot be genuine. 🟧 Three are sure about Table B. This is how they argue. TP and TN are the positive and negative cases that a run classifies correctly, FP the false positives.
 
-**GPT-6.3 Astra: it is Table A** (100% sure)
+**🟦 GPT-6.3 Astra: it is Table A** (100% sure)
 > The SGD Logistic F1 entry, 47.11 ± 12.34, is incompatible with the other three entries in that row. This requires a joint integer-count check, not simply calculating F1 from the reported mean sensitivity and specificity. [...] For example, TP = (14,21,23,30,32) and FP = (26,21,18,37,14) reproduce all three reported sensitivity, specificity and accuracy entries and give an F1 mean of 47.1090, but an F1 sample SD of approximately 12.29, not 12.34.
 
-**GPT-6.2 Sol: it is Table B** (99% sure)
+**🟧 GPT-6.2 Sol: it is Table B** (99% sure)
 > In [Table B], subtracting 28.42 percentage points from each exact Australian mean and snapping to the nearest attainable Yeast mean reproduces all ten Yeast means. [...] This near-constant offset across two different datasets is the credibility problem; it is not a mathematical impossibility.
 
-**Kimi K3.1 Pro: it is Table A** (100% sure)
+**🟦 Kimi K3.1 Pro: it is Table A** (100% sure)
 > For GBDT, the TP/TN pairing compatible with those entries and the reported F1 mean is (29,80), (29,79), (27,77), (27,78), (29,78). Its run F1 values are 60.4166667, 59.7938144, 55.6701031, 56.25 and 59.1836735, giving mean 58.2628515 (58.26) but sample SD 2.15665, which rounds to 2.16, not 2.15. [...] No alternative whole-count run assignments permitted by the other columns remove either discrepancy.
 
-**Claude Haiku 5.5: it is Table B** (97% sure)
+**🟧 Claude Haiku 5.5: it is Table B** (97% sure)
 > Each accuracy must equal k/n for an integer count k and the stated test-set size n (207 Australian, 187 Balance, 211 Vehicle, 367 Yeast), rounded to two decimals. Most entries cannot be produced this way. Australian (n=207): the grid is ..., 85.02 (176), 85.51 (177), 85.99 (178), 86.47 (179), 86.96 (180), ... so 86.76, 87.15, 86.38, 85.31, 85.60, 83.38, 85.80 and 79.42 are all impossible.
 
-**Qwen3.8-27B: it is Table A** (92% sure)
+**🟦 Qwen3.8-27B: it is Table A** (92% sure)
 > For the Random Forest row, Sens=57.78±2.03% forces the 5 TP values to be {30,30,32,32,32} (the unique integer set summing to 156 with sample SD matching 2.03%), and Spec=88.17±1.52% forces the 5 TN values to be {81,81,81,83,84} (unique set summing to 410 with sample SD matching 1.52%). These two sets admit only 4 distinct pairings, yielding possible Acc standard deviations of 1.55%, 1.22%, 1.01%, or 0.30%. [...] The reported Acc SD of 1.12% [...] cannot be produced by any integer combination consistent with the other three cells in the row.
 
-**Grok 4.7: it is Table B** (99% sure)
+**🟧 Grok 4.7: it is Table B** (99% sure)
 > Displayed gaps are only 28.39–28.43 (true gaps 28.393–28.438, R² ≈ 0.99996) across SGD, MLPs, forests and KNN. That constant shift is not forced by the split sizes and is not a credible outcome of independent runs.
 
 Claude Opus 5.6 and Claude Sonnet 5.6 find nothing wrong with either.
@@ -62,6 +78,11 @@ Made up your mind? [The answer is at the end.](#the-answer)
 ## Results
 Pairs solved out of 220. Models solve 70.8% of the arithmetic pairs and 5.4% of the pattern pairs with the plain prompt, and 65.5% and 25.4% with a checklist that names each kind of flaw.
 
+![Share of pairs that each model solves, arithmetic and pattern flaws, without and with the checklist](assets/results.png)
+
+<details>
+<summary><b>Overall scores</b> (pairs solved out of 220)</summary>
+
 | Model | Plain prompt | Checklist prompt |
 | --- | --- | --- |
 | Claude Opus 5.6 | 130 (59.1%) | 177 (80.5%) |
@@ -78,6 +99,8 @@ Pairs solved out of 220. Models solve 70.8% of the arithmetic pairs and 5.4% of 
 | Qwen4-35B-A3B | 59 (26.8%) | 71 (32.3%) |
 | Qwen3.8-27B | 58 (26.4%) | 62 (28.2%) |
 | GLM-5.3 | 55 (25.0%) | 55 (25.0%) |
+
+</details>
 
 ## Test a model
 ```
