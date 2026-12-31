@@ -6,10 +6,11 @@
 
 *As in "cooking the data". Do language models notice fabricated numbers in results tables?*
 
+<a href="https://arxiv.org/abs/2612.49090"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-2612.49090-B31B1B?logo=arxiv"></a>
 <a href="https://huggingface.co/datasets/xi-xiaoran/cookedbench"><img alt="Hugging Face dataset" src="https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-dataset-FFB000"></a>
-<img alt="240 fabricated and 120 genuine tables" src="https://img.shields.io/badge/tables-240_fabricated_%7C_120_genuine-D9623B">
-<img alt="14 models" src="https://img.shields.io/badge/models-14-3F6FA6">
-<img alt="Python 3" src="https://img.shields.io/badge/python-3-555555">
+<a href="#the-benchmark"><img alt="240 fabricated and 120 genuine tables" src="https://img.shields.io/badge/tables-240_fabricated_%7C_120_genuine-D9623B"></a>
+<a href="#results"><img alt="14 models" src="https://img.shields.io/badge/models-14-3F6FA6"></a>
+<a href="#test-a-model"><img alt="Python 3" src="https://img.shields.io/badge/python-3-555555"></a>
 <a href="https://github.com/xi-xiaoran/cookedbench/blob/main/LICENSE"><img alt="Code: MIT" src="https://img.shields.io/badge/code-MIT-2E7D32"></a>
 <a href="#licence"><img alt="Data: CC BY 4.0" src="https://img.shields.io/badge/data-CC_BY_4.0-2E7D32"></a>
 
@@ -122,7 +123,11 @@ Code: MIT. Our descriptions, labels, alterations and own experiments: CC BY 4.0.
 @misc{yang2026cookedbench,
   title={Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results},
   author={Zhen Yang},
-  year={2026}
+  year={2026},
+  eprint={2612.49090},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2612.49090}
 }
 ```
 
